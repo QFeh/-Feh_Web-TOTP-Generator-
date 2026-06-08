@@ -1,2 +1,2 @@
-# Iv-TOTP-Generator
-Ivoura's TOTP Generator
+# Feh-TOTP-Generator
+QFeh's TOTP Generator
